@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anderson | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <p class="badge">Software &amp; Game Developer</p>
+    <h1>Hi, I'm Anderson.</h1>
+    <p class="subtitle">
+      Building desktop applications in Python, mobile-responsive web apps in JavaScript, and pure-code 2D games in Godot 4.
+    </p>
+    <div class="hero-links">
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="https://github.com/gta5andersonrobinson-bot" target="_blank" rel="noopener" class="btn secondary">GitHub Profile</a>
+    </div>
+  </header>
+
+  <main id="projects" class="container">
+    <h2>Featured Projects</h2>
+    <div class="project-grid">
+      <article class="card">
+        <span class="tag">Python • CustomTkinter • SQLite</span>
+        <h3>Python App Hub</h3>
+        <p>
+          Desktop arcade hub featuring SHA-256 user authentication, persistent SQLite leaderboards, playable mini-games, and a standalone Windows executable.
+        </p>
+        <div class="card-links">
+          <a href="https://github.com/gta5andersonrobinson-bot/python-app" target="_blank" rel="noopener">Source Code →</a>
+          <a href="https://github.com/gta5andersonrobinson-bot/python-app/releases" target="_blank" rel="noopener">Download App.exe →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="tag">Godot 4 • GDScript (Pure Code)</span>
+        <h3>Arcade Pac-Man Prototype</h3>
+        <p>
+          Grid-based arcade game built programmatically using Godot's <code>_draw()</code> and <code>_physics_process()</code> loops with input buffering and ghost AI.
+        </p>
+        <div class="card-links">
+          <span class="muted">In Development</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="tag">HTML • CSS • JavaScript</span>
+        <h3>Frontend Web Lab</h3>
+        <p>
+          Collection of interactive DOM utilities, localStorage apps, and REST API tools built in vanilla JavaScript.
+        </p>
+        <div class="card-links">
+          <span class="muted">In Development</span>
+        </div>
+      </article>
+    </div>
+  </main>
+
+
+  <audio id="bg-music" src="bgm.mp3" loop preload="auto"></audio>
+
+ 
+
+  <script src="script.js"></script>
+</body>
+</html>
